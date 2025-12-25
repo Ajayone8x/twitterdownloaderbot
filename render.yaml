@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: twitter-downloader-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python twitter_bot.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: BOT_TOKEN
+        sync: false
